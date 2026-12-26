@@ -53,3 +53,27 @@ h1{font-weight:600;letter-spacing:-.02em}
 .mobile-nav .nav-item{color:#cfe0d6}
 :focus-visible{outline-color:#b8860b}
 ::selection{background:#e9d9a6}
+
+/* ---- Round 2: dashboard hero + KPI character ---- */
+.dashboard-title{background:#12392f;color:#fff;border-radius:10px;padding:28px 32px;position:relative;overflow:hidden;background-image:radial-gradient(circle at 92% 10%,#1f5546 0,transparent 45%),repeating-linear-gradient(135deg,transparent 0 22px,#ffffff06 22px 23px)}
+.dashboard-title h1{color:#fff;font-size:34px;max-width:620px}
+.dashboard-title .muted,.dashboard-title>div>p:first-child{color:#bcd3c7}
+.dashboard-title .date-pill{background:#ffffff14;border-color:#ffffff30;color:#fff}
+.kpi-card{position:relative;padding-top:20px;overflow:hidden}
+.kpi-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#12392f}
+.kpi-card:nth-child(2):before{background:#c2410c}
+.kpi-card:nth-child(3):before{background:#b8860b}
+.kpi-card:nth-child(4):before{background:#2f7d5b}
+.kpi-card:nth-child(2) .kpi-value{color:#c2410c}
+.kpi-value{font-size:40px;line-height:1.05}
+.kpi-card p{text-transform:uppercase;letter-spacing:.06em;font-size:11px;font-weight:600;color:#57534e}
+.kpi-icon{background:#f1eee5!important;color:#12392f!important;border-radius:6px}
+.kpi-card:hover,.card:hover{border-color:#cfc9b8}
+.kpi-card,.card{transition:border-color .16s,transform .16s}
+.kpi-card:hover{transform:translateY(-1px)}
+.section-heading h2,.card h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.deadline-row{border-radius:6px}.deadline-row:hover{background:#f6f4ee}
+.neighborhood-map{border:1px solid var(--border);border-radius:8px}
+.topbar .top-report{background:#12392f}
+.main-content{padding-top:24px}
+@media(max-width:767px){.dashboard-title{padding:22px 20px}.dashboard-title h1{font-size:26px}.kpi-value{font-size:32px}}
