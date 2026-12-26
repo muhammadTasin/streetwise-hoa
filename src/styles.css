@@ -14,3 +14,42 @@
 :root{font-size:16px}.nav-item{font-size:13px}.nav-section{font-size:11px;color:#64748b}.community-selector strong{font-size:13px}.community-selector small,.brand-hoa{font-size:11px}.user-profile strong{font-size:12px}.user-profile small{font-size:11px}.demo-note strong,.demo-note span{font-size:11px}.topbar-crumb,.top-report,.global-search,.global-search input{font-size:12px}.dashboard-title .muted{font-size:14px}.dashboard-title>div>p:first-child{font-size:12px}.overview-tabs{font-size:12px}.kpi-card p{font-size:12px}.kpi-card small{font-size:11px;color:#64748b}.trend-chip{font-size:10px}.section-heading h2{font-size:14px}.section-heading p.muted{font-size:12px}.chart-legend{font-size:11px}.chart-select{font-size:11px}.deadline-row strong{font-size:12px}.deadline-row small{font-size:11px;color:#64748b}.deadline-row>.text-red-700,.deadline-row>.text-slate-600{font-size:11px}.insight-row p{font-size:12px}.ai-insights>p,.ai-insights .text-sm{font-size:12px}.label{font-size:14px}.badge{font-size:12px}.btn,.btn-primary,.btn-ai,.btn-danger{font-size:13px}.text-slate-400{color:#64748b}.count-pill{font-size:10px;color:#a74a2c}.workspace-footer{font-size:11px;color:#64748b}.date-pill{font-size:12px}.ai-tag{font-size:10px}.muted{color:#526174}
 @media(max-width:767px){.input{font-size:16px}.icon-button{min-width:40px;min-height:40px}.topbar .icon-button{min-width:40px;min-height:40px}.top-report{min-height:40px}.kpi-card p{font-size:11px}.kpi-card small{font-size:10px}.trend-chip{font-size:10px}.dashboard-title .muted{font-size:13px}.overview-tabs{font-size:11px}.count-pill{font-size:9px}.btn,.btn-primary,.btn-ai,.btn-danger{min-height:44px}.date-pill{font-size:11px}.data-table td:before{font-size:12px}.deadline-row strong{font-size:12px}}
 .table-wrap{position:relative;max-width:100%}
+
+/* ---- Design refinement: warm, editorial, less template-y ---- */
+:root{--border:#e4e0d7;color:#1c1917;background:#f6f4ee}
+body{background:#f6f4ee;font-feature-settings:"cv11","ss01"}
+h1,.kpi-value,.brand{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
+h1{font-weight:600;letter-spacing:-.02em}
+.kpi-value{font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.card,.kpi-card,.table-wrap,.ai-card,.ai-insights{background:#fffefb;border:1px solid var(--border);border-radius:8px;box-shadow:none}
+.ai-card,.ai-insights{background:#fffefb;border:1px solid var(--border);border-left:3px solid #12392f}
+.ai-tag,.demo-note,.sidebar .ai-tag{display:none}
+.ai-nav,.ai-nav svg{color:inherit}
+.btn,.btn-primary,.btn-ai,.btn-danger,.input,.date-pill{border-radius:6px}
+.btn{background:#fffefb;border-color:#d9d4c7;color:#292524}.btn:hover{background:#f1eee5;border-color:#c9c3b3}
+.btn-primary{background:#12392f;border-color:#12392f;box-shadow:none}.btn-primary:hover{background:#0c2a22}
+.btn-ai{background:#f1eee5;color:#12392f;border-color:#d9d4c7}.btn-ai:hover{background:#e8e4d8}
+.input{background:#fffefb;border-color:#d9d4c7}
+.badge{border-radius:4px;font-weight:600;letter-spacing:.01em}
+.data-table th{background:#f1eee5;color:#57534e;text-transform:uppercase;letter-spacing:.06em;font-size:11px;border-bottom:1px solid var(--border)}
+.data-table td{border-bottom:1px solid #eeeadf}.data-table tbody tr:hover{background:#faf8f2}
+.muted,.eyebrow{color:#57534e}
+.topbar{background:#f6f4ee;border-bottom:1px solid var(--border)}
+.workspace-footer{border-top:1px solid var(--border)}
+.overview-tabs{border-bottom-color:var(--border)}
+.overview-tabs>.selected{border-bottom-color:#12392f;color:#12392f}
+/* dark forest sidebar */
+.sidebar{background:#12392f;border-right:0;color:#e7efe9}
+.brand{color:#fff}.brand-mark{background:#e9d9a6;color:#12392f}.brand-hoa{color:#a9c2b6}
+.community-selector{background:#1a4a3e;border-color:#25594b;color:#fff}.community-selector small{color:#a9c2b6}
+.community-icon{background:#25594b;border-color:#2f6a5b;color:#e9d9a6}
+.nav-section{color:#8fb0a2}
+.nav-item{color:#cfe0d6}.nav-item svg{color:#8fb0a2}
+.nav-item:hover{background:#1a4a3e;color:#fff}
+.nav-item.active{background:#e9d9a6;color:#12392f}.nav-item.active svg{color:#12392f}
+.nav-count{background:transparent;border-color:#3b6b5d;color:#cfe0d6}
+.user-profile{background:#0f3128;border-top-color:#25594b;color:#fff}.user-profile small{color:#a9c2b6}
+.avatar{box-shadow:none;border-color:#12392f}
+.mobile-nav .nav-item{color:#cfe0d6}
+:focus-visible{outline-color:#b8860b}
+::selection{background:#e9d9a6}
