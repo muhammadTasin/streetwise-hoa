@@ -31,13 +31,13 @@ npm run build
 npm run preview
 ```
 
-Stack: Vite, React 18, TypeScript, Tailwind CSS 3, React Router 6, Lucide, Recharts. No backend or login service. The seed has 24 properties, 30 violations, 12 notices, 10 fines, 6 inspections and 10 rules. Dates are relative to the first visit/reset. Settings → Reset demo data restores all collections and the community profile together.
+Stack: Vite, React 18, TypeScript, Tailwind CSS 3, React Router 6, Lucide, Recharts. No shared database or login service. A stateless Vercel function protects the optional Gemini credential. The seed has 24 properties, 30 violations, 12 notices, 10 fines, 6 inspections and 10 rules. Dates are relative to the first visit/reset. Settings → Reset demo data restores all collections and the community profile together.
 
-## Optional Gemini
+## Secure Gemini connection
 
-Default mode requires no configuration. For a private development experiment, set `VITE_GEMINI_API_KEY` in an ignored `.env.local`, then restart Vite. The adapter uses the requested `gemini-2.0-flash` REST endpoint; provider errors, retirement or malformed responses fall back explicitly to local mode. It accepts real image input for photo analysis and a current data snapshot for Copilot.
+The deployed app calls a stateless Vercel function at `/api/ai`. It reads `GEMINI_API_KEY` only from Vercel's sensitive production environment variables. The browser never receives the credential. Add or rotate that variable through Vercel's secret UI/CLI, then redeploy. Never put it in any `VITE_*` variable. The adapter uses the authenticated, available `gemini-2.5-flash` model and falls back to the local engine on provider errors. Local Vite development stays key-free; use Vercel development tooling to exercise the server function.
 
-**Vite variables are public browser code. Never configure a secret Gemini key in a publicly deployed build.** A production Gemini integration needs a server-side secret proxy, outside this no-backend demo's scope. No key is set in the public deployment. Optional Gemini requests send the selected fictional records/photo to Google; the default local engine performs no such request.
+All application records are stored in the browser-local database, with a separate dataset for each browser. The AI function does not store records, images, or prompts. AI tasks transmit only the selected data needed for the task to Google. Notices send selected property/case details; Copilot receives a snapshot without photos or owner contact details. The endpoint enforces bounded inputs/output and request timeouts. Instance-local throttling reduces accidental bursts; provider quotas remain necessary for global spend control on a public demo.
 
 ## Deployment and rollback
 

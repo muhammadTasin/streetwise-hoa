@@ -20,3 +20,8 @@
 - [ ] Root: build shared components and dashboard analytics. Verify fresh npm run build, responsive screenshots, and empty/loading states.
 - [ ] Fresh reviewers: inspect correctness/React/TypeScript and security, one consolidated pass each, no overlapping implementation ownership.
 - [ ] Root: apply blockers, rerun build and browser smoke, dependency/secret scan; write README; commit and create requested public repo; deploy Vercel or Netlify and verify public deep routes. Return exact URLs and twelve qualified claims.
+
+## Secret AI integration follow-up
+- [ ] Worker: own api/ai.mjs; implement stateless validated task proxy, server-only secret, sanitized errors, bounded provider requests. Verify health and malformed task cases without provider calls.
+- [ ] Root: remove direct browser Gemini adapter; send minimal task data to /api/ai; preserve local fallback. Update local database UI and documentation. Verify fresh build and no secret/provider-key strings in assets.
+- [ ] Security and TypeScript reviewers: review new endpoint/client boundary and quota controls. Root: resolve concrete findings, verify deployed real notice/copilot generation, source/bundle credential absence, and all data stays browser-local.
