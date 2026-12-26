@@ -1,0 +1,3 @@
+const styles:Record<string,string>={'Reported':'bg-slate-100 text-slate-700','Notice Sent':'bg-blue-50 text-blue-700','Cure Period':'bg-amber-50 text-amber-800','Fined':'bg-red-50 text-red-700','Resolved':'bg-emerald-50 text-emerald-700','Appealed':'bg-violet-50 text-violet-700','Unpaid':'bg-amber-50 text-amber-800','Paid':'bg-emerald-50 text-emerald-700','Waived':'bg-slate-100 text-slate-700','Scheduled':'bg-blue-50 text-blue-700','In Progress':'bg-amber-50 text-amber-800','Completed':'bg-emerald-50 text-emerald-700'};
+export function StatusBadge({status}:{status:string}){return <span className={`badge ${styles[status]??'bg-slate-100 text-slate-700'}`}><span className="h-1.5 w-1.5 rounded-full bg-current"/>{status}</span>}
+export default StatusBadge;

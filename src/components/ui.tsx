@@ -1,0 +1,2 @@
+import type {ReactNode} from 'react';
+export function PageHeader({title,description,children,eyebrow}:{title:string;description?:string;children?:ReactNode;eyebrow?:string}){return <div className="page-header"><div>{eyebrow&&<p className="eyebrow mb-2">{eyebrow}</p>}<h1>{title}</h1>{description&&<p className="muted mt-2">{description}</p>}</div>{children&&<div className="flex flex-wrap items-center gap-2">{children}</div>}</div>}
